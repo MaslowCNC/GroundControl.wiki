@@ -1,1 +1,3 @@
-Welcome to the GroundControl wiki!
+To add:
+
+List of tested platforms
