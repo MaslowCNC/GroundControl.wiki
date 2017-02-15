@@ -4,11 +4,11 @@ This is a place meant to serve as a repository for information about the PC side
 
 Pages you might be interested in:
 
-[List of tested software platforms](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+[List of tested software platforms](https://github.com/MaslowCNC/GroundControl/wiki/Tested-Software-Platforms)
 
-[List of CAD programs](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+[List of CAD programs](https://github.com/MaslowCNC/GroundControl/wiki/CAD-(Computer-Aided-Design)-software-packages)
 
-[List of CAM programs](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+[List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-geneartion)-programs)
 
 [Electronics Wiki page](https://github.com/MaslowCNC/Electronics/wiki)
 
