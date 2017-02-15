@@ -1,0 +1,9 @@
+Platforms tested to run the Ground Control software. The goal is to support all reasonably modern version of Windows, Mac, and Linux. Support for older computers is nice because using an old computer as a dedicated CNC router controller is a good way to get a free controller and prevent some e-waste, however sometimes finding the right drivers for older hardware can be tricky.
+
+
+| OS:                           | Works? (yes/no):      | Date tested:        |  Notes:                            |
+| ------------------------------|:---------------------:|:-------------------:|:----------------------------------:|
+| Windows 10                    |          Yes          |       2/15/17       |  Bar's computer tested regularly   |
+| Windows 10 tablet edition     |          Yes          |       2/15/17       |  Multi-touch works                 |
+| OS X 10.10                    |          No           |       2/14/17       |  Serial connection issues, pull request to fix |
+| Raspberry Pi                  |          No           |                     |  Runs, mouse doesn't show up       |
