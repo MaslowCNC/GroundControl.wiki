@@ -1,4 +1,5 @@
 | Name                          | Free (yes/no):| Website:                |  Notes:                                   |
 | ------------------------------|:-------------:|:-----------------------:|:-----------------------------------------:|
-| Sketchup                      |    Yes        |http://www.sketchup.com/ | Good place to start, somewhat infuriating |
+| Sketchup                      |     Yes       |http://www.sketchup.com/ | Good place to start, somewhat infuriating |
+| Fusion 360                    |     Yes       |https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-activate-start-up-or-educational-licensing-for-Fusion-360.html|https://www.youtube.com/channel/UCiMwMz3RMbW5mbx0iDcRQ2g|
 
