@@ -3,3 +3,4 @@
 | MakerCAM        |    Yes        | www.makercam.com                         | Good place to start, somewhat infuriating |
 | JScut           |    Yes        | www.jscut.org                            | Slightly more advanced than MakerCAM      |
 | Heeks CAD       |    No         | https://sites.google.com/site/heekscad/  | Slightly more advanced than JScut, offline      |
+| Fusion 360                    |     Yes       |https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-activate-start-up-or-educational-licensing-for-Fusion-360.html|https://www.youtube.com/channel/UCiMwMz3RMbW5mbx0iDcRQ2g|
