@@ -1,4 +1,4 @@
-Welcome to the Mechanics wiki!
+Welcome to the Software wiki!
 
 This is a place meant to serve as a repository for information about the PC side software of the Maslow CNC. The forums provide a good place to chat and swap ideas, but as the conversation moves on information can be lost. The role of the wiki is to provide a place to preserve information which can be of use to future CNC builders.
 
