@@ -21,11 +21,15 @@ TODO
 ### Instructions to create an Android APK
 
 Download [Buildozer VM](https://kivy.org/#download), run in [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
 Upgrade Buildozer:
 
     $ sudo pip install --upgrade buildozer
 
-Download, extract, and change directory to Ground Control ZIP: https://github.com/MaslowCNC/GroundControl
+Download [Ground Control ZIP](https://github.com/MaslowCNC/GroundControl), extract, and change to directory
+
+    $ cd ~/Downloads/GroundControl-master 
+
 Add version to main.py (right above if name=='main' appears to work): 
 
      version = "0.83"
