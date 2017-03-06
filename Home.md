@@ -14,4 +14,4 @@ Pages you might be interested in:
 
 [Software Wiki page](https://github.com/MaslowCNC/GroundControl/wiki)
 
-[Mechanics Wiki page](https://github.com/MaslowCNC/Mechanics)
+[Mechanics Wiki page](https://github.com/MaslowCNC/Mechanics/wiki)
