@@ -1,0 +1,17 @@
+One of the major advantages of digital fabrication is that we can download and build from the work of others. Here are some good project websites. Please add to this list as you come across good resources.
+
+### Open Desk:
+-Good for furniture
+-https://www.opendesk.cc/
+
+### Wiki House:
+-House plans
+-https://wikihouse.cc/
+
+### CNC Kayaks
+-Kayak plans
+-http://cnckayaks.com/
+
+### CNC Routing Projects
+-Furniture and Architecture Plans
+-http://www.cncrouting.co.uk/projects/
