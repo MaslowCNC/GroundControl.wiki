@@ -7,3 +7,4 @@ Platforms tested to run the Ground Control software. The goal is to support all 
 | Windows 10 tablet edition     |          Yes          |       2/15/17       |  Multi-touch works                 |
 | OS X 10.10, 10.12             |          Yes          |       2/16/17       |  Serial connection issue #72, has been resolved
 | Raspberry Pi                  |          Yes          |       3/6/17        |  Setup using KivyPie, working on creating .dmg|
+| Ubuntu 16.04                  |          Yes          |       3/8/17        ||
