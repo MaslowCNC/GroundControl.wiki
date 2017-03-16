@@ -17,4 +17,10 @@ Launch Ground Control by using the command `python main.py` from within the fold
 
 ## How to run Ground Control on a Raspberry Pi
 
-...coming soon...
+### Step 1: Download KivyPie
+Download the latest KivyPie image from [http://kivypie.mitako.eu/kivy-download.html](http://kivypie.mitako.eu/kivy-download.html)
+
+### Step 2: Burn KivyPie to an SD Card
+Burn the KivyPie to an SD card. There are many guides about how to do this on the internet, the official one is [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
+
+...on going...
