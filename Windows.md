@@ -1,5 +1,5 @@
 # Windows
-## From Installer
+## How to install and run the prepackaged version of Ground Control
 
 ### Step 1: Download
 Download the latest Windows version of Ground Control from https://github.com/MaslowCNC/GroundControl/releases.
@@ -13,7 +13,7 @@ Extract the zipped folder
 Launch Ground Control by clicking the "Launch Ground Control" shortcut. Check back regularly, new versions of Ground Control will be released weekly.
 ![Launch windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Windows.JPG)
 
-## From Source
+## How to install and run Ground Control from the source code
 Ground Control is built using the 2.7.x version of the python language. 2.7 was chosen 
 instead of 3.x because the support for compiling binaries for the 3.x version is not 
 good enough yet. Maslow uses the Kivy framework for the UI (https://kivy.org/#home) and
