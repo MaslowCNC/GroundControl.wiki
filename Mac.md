@@ -28,9 +28,12 @@ Install Cython with the command `pip install -I Cython==0.23`
 ### Step 4: Install Kivy 
 Install Kivy with the command `USE_OSX_FRAMEWORKS=0 pip install kivy`
 
-### Step 5: Download Ground Control
+### Step 5: Install PySerial
+Install PySerial with the command `pip install pyserial`
+
+### Step 6: Download Ground Control
 Download the latest version of the Ground Control source code from [https://github.com/MaslowCNC/GroundControl](https://github.com/MaslowCNC/GroundControl) using the **"Clone or download"** button on in the upper right of the screen.
 ![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.JPG)
 
-### Step 6: Launch Ground Control
+### Step 7: Launch Ground Control
 Launch Ground Control using the command `python main.py` from within the Ground Control folder which contains the file main.py
