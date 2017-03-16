@@ -29,3 +29,17 @@ Maslow can be manually moved around the work area using the arrow and home keys 
 The current machine position is displayed in the digital position readout. The connection status is indicated, and if a program is being run, the current line number and the percentage that the file is complete is indicated. An overview of commands being sent to the machine are visible in the command log.
 
 {picture of machine feedback area}
+
+# Actions / Settings Menus
+### Settings Menu
+The settings menu allows you to change machine settings like the dimensions of the machine.
+
+{picture of settings}
+
+### Actions Menu
+The actions menu allows you to open a gcode file, connect to Maslow, or calibrate the motors.
+
+* **Open File**-Open a new G-code file
+* **Update Gcode**-Reload the current gcode file
+
+{photo of actions menu}
