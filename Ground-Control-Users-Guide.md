@@ -40,6 +40,14 @@ The settings menu allows you to change machine settings like the dimensions of t
 The actions menu allows you to open a gcode file, connect to Maslow, or calibrate the motors.
 
 * **Open File**-Open a new G-code file
-* **Update Gcode**-Reload the current gcode file
+* **Update Gcode**-Reload the current G-code file
+* **View Gcode**-View the text of the current G-code program
+* **Reset View**-Recenter the G-code preview canvas
+* **Connect**-Connect to Maslow on the selected port
+* **Ports**-A drop down menu with all of the connection options
+* **Update List** - Update the list of available ports. Automatic on most operating systems.
+* **Calibrate Chain Length**-Measure out a known length of chain. This is done by hooking the first link on each chain to the gear tooth at 12:00 o'clock. Note that while the chain is short it can become tangled easily so it's important to keep an eye on it.
+* **Calibrate Motors**-Calibrate the machine to compensate for the non-linear response curve of electric motors.
+* **Return to Center**-Move the machine back to the center of the board.
 
 {photo of actions menu}
