@@ -8,7 +8,7 @@ Pages you might be interested in:
 
 [List of CAD programs](https://github.com/MaslowCNC/GroundControl/wiki/CAD-(Computer-Aided-Design)-software-packages)
 
-[List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-geneartion)-programs)
+[List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs)
 
 [Electronics Wiki page](https://github.com/MaslowCNC/Electronics/wiki)
 
