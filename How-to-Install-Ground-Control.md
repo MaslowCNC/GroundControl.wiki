@@ -4,15 +4,10 @@ Ground Control is written in the Python programing language. Python is a program
 
 ## Windows
 
-Windows instillation instructions are [here](https://github.com/MaslowCNC/GroundControl/wiki/Windows).
+Instructions to install Ground Control on Windows computers from either the installer or the source code are [here](https://github.com/MaslowCNC/GroundControl/wiki/Windows).
 
 ## Mac
-### From Installer
-### From Source
+Instructions to install Ground Control on Mac computers from either the installer or the source code are [here](https://github.com/MaslowCNC/GroundControl/wiki/Mac).
 
 ## Linux
-### From Source
-
-## Raspberry Pi
-### From img
-### From Source
+Instructions to install Ground Control on Linux computers including Raspberry Pi are [here](https://github.com/MaslowCNC/GroundControl/wiki/Linux).
