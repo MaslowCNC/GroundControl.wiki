@@ -11,7 +11,7 @@ The main Ground Control interface is broken into four parts. These are the gcode
 # Gcode Preview Area
 The center of the window is the Gcode preview area. Here you can see the 4*8 work area of the machine and any parts you have open and ready to cut. The machine's position is indicated with a white cross indicator. You can pan by clicking and dragging and zoom by scrolling. On touch screens you can touch and drag to pan or pinch to zoom. The cross hair indicator is made from three concentric circles. 
 
-{picture of gcode preview area here}
+![gcode preview](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Gcode.JPG)
 
 The outer circle is a scale reference and is 50mm in size. Within that circle is a second scale reference 1mm in size. The third concentric circle changes size and indicates the positioning error currently experienced by the machine. This is a check to see if something is going wrong, and a reminder of how much the PID control system can be improved.
 
