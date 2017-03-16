@@ -13,3 +13,24 @@ Install Ground Control by moving it into your applications folder.
 ### Step 3: Launch Ground Control
 Launch Ground Control by right clicking the icon in your applications folder and selecting "Open". You can also launch Ground Control by double clicking the icon, but you may see a security warning which won't let you run the program.
 ![launch mac](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Ground%20Control.png)
+
+## Install and run Ground Control from the source
+
+### Step 1: Install Homebrew 
+Install Homebrew by the command `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` in the command prompt.
+
+### Step 2: Install Kivy Dependancies
+Install Kivy dependencies by running the command `brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer gstreamer` from the command prompt
+
+### Step 3: Install Cython
+Install Cython with the command `pip install -I Cython==0.23`
+
+### Step 4: Install Kivy 
+Install Kivy with the command `USE_OSX_FRAMEWORKS=0 pip install kivy`
+
+### Step 5: Download Ground Control
+Download the latest version of the Ground Control source code from [https://github.com/MaslowCNC/GroundControl](https://github.com/MaslowCNC/GroundControl) using the **"Clone or download"** button on in the upper right of the screen.
+![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.JPG)
+
+### Step 6: Launch Ground Control
+Launch Ground Control using the command `python main.py` from within the Ground Control folder which contains the file main.py
