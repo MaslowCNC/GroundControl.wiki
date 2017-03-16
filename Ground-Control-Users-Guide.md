@@ -15,7 +15,7 @@ The center of the window is the Gcode preview area. Here you can see the 4*8 wor
 
 The outer circle is a scale reference and is 50mm in size. Within that circle is a second scale reference 1mm in size. The third concentric circle changes size and indicates the positioning error currently experienced by the machine. This is a check to see if something is going wrong, and a reminder of how much the PID control system can be improved.
 
-{picture of cross hairs here}
+**{picture of cross hairs here}**
 
 Cuts are drawn on the canvas as solid lines. When the machine will re-position between cuts, it is indicated with a dashed line. Points where the depth of the router changes are indicated with green dots for the bit retracting and red dots for where the bit goes deeper.
 
@@ -28,7 +28,7 @@ Maslow can be manually moved around the work area using the arrow and home keys 
 # Machine Feedback
 The current machine position is displayed in the digital position readout. The connection status is indicated, and if a program is being run, the current line number and the percentage that the file is complete is indicated. An overview of commands being sent to the machine are visible in the command log.
 
-{picture of machine feedback area}
+**{picture of machine feedback area}**
 
 # Actions / Settings Menus
 ### Settings Menu
