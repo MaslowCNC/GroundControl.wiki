@@ -6,16 +6,15 @@ The objective of Ground Control is to provide a simple interface which allows yo
 
 The main Ground Control interface is broken into four parts. These are the gcode preview area, the machine control buttons area, the machine feedback area, and the Actions/Settings menus.
 
-{overview photo here}
+![main interface](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MainInterface.JPG)
 
 # Gcode Preview Area
 The center of the window is the Gcode preview area. Here you can see the 4*8 work area of the machine and any parts you have open and ready to cut. The machine's position is indicated with a white cross indicator. You can pan by clicking and dragging and zoom by scrolling. On touch screens you can touch and drag to pan or pinch to zoom. The cross hair indicator is made from three concentric circles. 
 
-{Picture of preview area here}
+![preview overview](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/PreviewOverview.JPG)
 
 The outer circle is a scale reference and is 50mm in size. Within that circle is a second scale reference 1mm in size. The third concentric circle changes size and indicates the positioning error currently experienced by the machine. This is a check to see if something is going wrong, and a reminder of how much the PID control system can be improved.
-
-**{picture of cross hairs here}**
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Crosshairs.JPG)
 
 Cuts are drawn on the canvas as solid lines. When the machine will re-position between cuts, it is indicated with a dashed line. Points where the depth of the router changes are indicated with green dots for the bit retracting and red dots for where the bit goes deeper.
 
@@ -25,16 +24,18 @@ Cuts are drawn on the canvas as solid lines. When the machine will re-position b
 # Machine Control
 Maslow can be manually moved around the work area using the arrow and home keys in the machine control area. The distance moved is controlled by clicking the **Dist to move** button. The **Z-Out** and **Z-In** buttons will raise and lower the z-axis if one is attached. The open file can be run by pressing the **Run** button, and the machine can be stopped by pressing the **Stop** button. While the **Stop** button halts the machine immediately and exits the G-code being executed, the pause **||** button halts the machine after it finishes the executing the current line of G-code allowing the program to be easily resumed by pressing the **Run** button again. The **<<10**, **<1**, **1>**, and **10>>** buttons will jump forward or backwards by 10 lines of code allowing the program to be fast forwarded or resumed later.
 
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MachineControls.JPG)
+
 # Machine Feedback
 The current machine position is displayed in the digital position readout. The connection status is indicated, and if a program is being run, the current line number and the percentage that the file is complete is indicated. An overview of commands being sent to the machine are visible in the command log.
 
-**{picture of machine feedback area}**
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Machine%20Feedback%20Area.JPG)
 
 # Actions / Settings Menus
 ### Settings Menu
 The settings menu allows you to change machine settings like the dimensions of the machine.
 
-{picture of settings}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Settings.JPG)
 
 ### Actions Menu
 The actions menu allows you to open a gcode file, connect to Maslow, or calibrate the motors.
@@ -50,4 +51,4 @@ The actions menu allows you to open a gcode file, connect to Maslow, or calibrat
 * **Calibrate Motors**-Calibrate the machine to compensate for the non-linear response curve of electric motors.
 * **Return to Center**-Move the machine back to the center of the board.
 
-{photo of actions menu}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Actions.JPG)
