@@ -26,7 +26,7 @@ version 2.7.x, available for free here: https://www.python.org/downloads/
 Once you have installed python 2.7.x open the command prompt and type 
 
 ```
->python --version
+python --version
 ```
 
 You should then see something similar to this:
@@ -46,7 +46,7 @@ called pip.
 
 To install pyserial, type:
 ```
->python -m pip install pyserial
+python -m pip install pyserial
 ```
 
 and let pip do it's magic.
@@ -57,7 +57,7 @@ Installing Kivy is a little more complicated. First, check to make sure your ver
 pip is up to date by running:
 
 ```
->python -m pip install --upgrade pip wheel setuptools
+python -m pip install --upgrade pip wheel setuptools
 ```
 
 Then install dependencies by running:
@@ -81,7 +81,7 @@ were unclear.
 Ground Control can be run from the command line using the command 
 
 ```
->python main.py
+python main.py
 ```
 
 run from within the folder where main.py is located.
