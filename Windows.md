@@ -13,6 +13,8 @@ Extract the zipped folder
 Launch Ground Control by clicking the "Launch Ground Control" shortcut. Check back regularly, new versions of Ground Control will be released weekly.
 ![Launch windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Windows.JPG)
 
+That's it! You are done. No need to keep reading down unless you want to run Ground Control directly from the source code.
+
 ## How to install and run Ground Control from the source code
 Ground Control is built using the 2.7.x version of the python language. 2.7 was chosen 
 instead of 3.x because the support for compiling binaries for the 3.x version is not 
