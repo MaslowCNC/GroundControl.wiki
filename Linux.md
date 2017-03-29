@@ -16,11 +16,29 @@ Download a copy of the Ground Control source code from [https://github.com/Maslo
 Launch Ground Control by using the command `python main.py` from within the folder 
 
 ## How to run Ground Control on a Raspberry Pi
+These instructions were written using a Raspberry Pi 3, but the instructions should be similar for other operating systems.
 
 ### Step 1: Download KivyPie
 Download the latest KivyPie image from [http://kivypie.mitako.eu/kivy-download.html](http://kivypie.mitako.eu/kivy-download.html)
 
 ### Step 2: Burn KivyPie to an SD Card
 Burn the KivyPie to an SD card. There are many guides about how to do this on the internet, the official one is [here](https://www.raspberrypi.org/documentation/installation/installing-images/).
+
+### Step 3: Login
+Boot the Raspberry Pi and log in using the default user name and password:
+`Login: Sysop Password: Posys`
+
+### Step 4: Connect to the internet
+Connect your Pi to the internet by plugging in an Ethernet port or by following [these instructions](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis) to connect to wifi from the command line.
+
+### Step 5: Install PySerial
+Install PySerial with the command `sudo pip install pyserial`
+
+### Step 6: Download Ground Control
+Download Ground Control with the command `git clone https://github.com/MaslowCNC/GroundControl.git`
+
+
+
+
 
 ...on going...
