@@ -15,7 +15,7 @@ Download a copy of the Ground Control source code from [https://github.com/Maslo
 ### Step 4: Launch Ground Control
 Launch Ground Control by using the command `python main.py` from within the folder 
 
-## How to run Ground Control on a Raspberry Pi
+# How to run Ground Control on a Raspberry Pi
 These instructions were written using a Raspberry Pi 3, but the instructions should be similar for other operating systems.
 
 ### Step 1: Download KivyPie
@@ -31,14 +31,23 @@ Boot the Raspberry Pi and log in using the default user name and password:
 ### Step 4: Connect to the internet
 Connect your Pi to the internet by plugging in an Ethernet port or by following [these instructions](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis) to connect to wifi from the command line.
 
-### Step 5: Install PySerial
-Install PySerial with the command `sudo pip install pyserial`
+### Step 3: Install Kivy
+As of this writing the current version of KivyPi does not actually come with Kivy installed for python 2 which seems like an oversight. Install Kivy with the commands:
 
-### Step 6: Download Ground Control
+`sudo apt-get update`
+
+`sudo apt-get install python2-kivypie`
+
+`sudo ln -sf /usr/bin/python2 /usr/bin/kivy`
+
+### Step 4: Install PySerial
+Install PySerial with the command `sudo apt-get install python-serial`
+
+### Step 5: Download Ground Control
 Download Ground Control with the command `git clone https://github.com/MaslowCNC/GroundControl.git`
 
+### Step 6: Launch Ground Control
+Launch Ground Control with the command `python main.py`
 
-
-
-
-...on going...
+### Step 7: More
+See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more information about how to do things like make Ground Control launch on startup turning your Raspberry Pi into a touch screen controller, or how to VNC into your Raspberry Pi.
