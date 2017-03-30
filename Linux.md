@@ -42,6 +42,20 @@ As of this writing the current version of KivyPi does not actually come with Kiv
 
 `sudo ln -sf /usr/bin/python2 /usr/bin/kivy`
 
+### Step 3a: Configure Kivy
+To remedy double-typing of characters and double-clicking of buttons when using a USB HID input device (keyboard/mouse) edit the Kivy ini file with the following command:
+
+    sudo nano ~/.kivy/config.ini
+
+Which will open the ini file in a text editor. Comment the line that reads 
+    %(name)s=probesysfs,provider=hidinput
+
+so it will now read
+
+    #%(name)s=probesysfs,provider=hidinput
+
+Save the file by pressing Ctrl+x then y then press enter.
+
 ### Step 4: Install PySerial
 Install PySerial with the command `sudo apt-get install python-serial`
 
