@@ -26,7 +26,8 @@ Burn the KivyPie to an SD card. There are many guides about how to do this on th
 
 ### Step 3: Login
 Boot the Raspberry Pi and log in using the default user name and password:
-`Login: sysop Password: sosys`
+`Login: sysop Password: posys`
+
 Note both the login and password are lower-case
 
 ### Step 4: Connect to the internet
