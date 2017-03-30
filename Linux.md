@@ -47,7 +47,7 @@ Install PySerial with the command `sudo apt-get install python-serial`
 Download Ground Control with the command `git clone https://github.com/MaslowCNC/GroundControl.git`
 
 ### Step 6: Launch Ground Control
-Launch Ground Control with the command 'cd /home/sysop/GroundControl/' and `sudo python main.py`
+Launch Ground Control with the command `cd /home/sysop/GroundControl/ ` and `sudo python main.py`
 
 ### Step 7: More
 See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more information about how to do things like make Ground Control launch on startup turning your Raspberry Pi into a touch screen controller, or how to VNC into your Raspberry Pi.
