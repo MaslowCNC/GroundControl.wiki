@@ -42,12 +42,13 @@ As of this writing the current version of KivyPi does not actually come with Kiv
 
 `sudo ln -sf /usr/bin/python2 /usr/bin/kivy`
 
-### Step 3a: Configure Kivy
+### Step 3a: Configure Kivy (correct double inputs)
 To remedy double-typing of characters and double-clicking of buttons when using a USB HID input device (keyboard/mouse) edit the Kivy ini file with the following command:
 
     sudo nano ~/.kivy/config.ini
 
-Which will open the ini file in a text editor. Comment the line that reads 
+Which will open the ini file in a text editor. Comment the line that reads
+
     %(name)s=probesysfs,provider=hidinput
 
 so it will now read
@@ -61,6 +62,21 @@ Install PySerial with the command `sudo apt-get install python-serial`
 
 ### Step 5: Download Ground Control
 Download Ground Control with the command `git clone https://github.com/MaslowCNC/GroundControl.git`
+
+### Step 5a: Configure Kivy theme to correct mouse click position
+Backup the existing theme file with the command
+
+    sudo mv /usr/local/lib/python2.7/dist-packages/kivy/data/images/defaulttheme-0.png /usr/local/lib/python2.7/dist-packages/kivy/data/images/defaulttheme-0.old.png
+
+Copy one of two theme files from Ground Control.
+
+For the Maslow Theme, use the command
+
+    sudo cp ~/GroundControl/Images/MaslowTheme.png /usr/local/lib/python2.7/dist-packages/kivy/data/images/defaulttheme-0.png
+
+For the standard Kivy Theme (with a replacement cursor), use the command
+
+    sudo cp ~/GroundControl/Images/ArrowTheme.png /usr/local/lib/python2.7/dist-packages/kivy/data/images/defaulttheme-0.png
 
 ### Step 6: Launch Ground Control
 Launch Ground Control with the command `cd /home/sysop/GroundControl/ ` and `sudo python main.py`
