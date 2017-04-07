@@ -57,6 +57,10 @@ so it will now read
 
 Save the file by pressing Ctrl+x then y then press enter.
 
+Repeat the process for root.
+
+    sudo nano /root/.kivy/config.ini
+
 ### Step 4: Install PySerial
 Install PySerial with the command `sudo apt-get install python-serial`
 
