@@ -5,3 +5,4 @@
 | Heeks CAD     |    No         | https://sites.google.com/site/heekscad/  | Slightly more advanced than JScut, offline    |
 | Fusion 360    |    Yes        | https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-activate-start-up-or-educational-licensing-for-Fusion-360.html | https://www.youtube.com/channel/UCiMwMz3RMbW5mbx0iDcRQ2g|
 | PyCAM         |    Yes        | http://pycam.sourceforge.net             | Cross platform. Reasonably powerful but simple. Works well with .svg files from Inkscape.|
+| Easel         |    Yes        | http://easel.inventables.com/            | Cross platform web based CAM. Large community of users for help  |
