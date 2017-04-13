@@ -40,15 +40,30 @@ The settings menu allows you to change machine settings like the dimensions of t
 ### Actions Menu
 The actions menu allows you to open a gcode file, connect to Maslow, or calibrate the motors.
 
+**View Menu**
 * **Open File**-Open a new G-code file
 * **Update Gcode**-Reload the current G-code file
 * **View Gcode**-View the text of the current G-code program
 * **Reset View**-Recenter the G-code preview canvas
+
+**Run Menu**
+* **Quit Ground Control** - Exit the program
+* **Return To Center** - Move the machine to the center of the plywood instead of the home position
+
+**Connect Menu**
 * **Connect**-Connect to Maslow on the selected port
 * **Ports**-A drop down menu with all of the connection options
 * **Update List** - Update the list of available ports. Automatic on most operating systems.
-* **Calibrate Chain Length**-Measure out a known length of chain. This is done by hooking the first link on each chain to the gear tooth at 12:00 o'clock. Note that while the chain is short it can become tangled easily so it's important to keep an eye on it.
+
+**Diagnostics Menu**
+* **Test Motors/Encoders** - Run a diagnostic on all motors and encoders. Each  motor will move, and the test results will be printed to the terminal
+* **Calibrate Machine Dimensions** - Use the machine to measure itself, coming soon
+* **Calibrate Chain Length - Automatic**-Measure out a known length of chain. This is done by hooking the first link on each chain to the gear tooth at 12:00 o'clock. Note that while the chain is short it can become tangled easily so it's important to keep an eye on it.
 * **Calibrate Motors**-Calibrate the machine to compensate for the non-linear response curve of electric motors.
-* **Return to Center**-Move the machine back to the center of the board.
+* **About** - Information about this version of Ground Control
+* **Advanced** - Advanced diagnostic features
+* **Advanced -> Calibrate Chain Length - Manual** - To use this feature, manually set the chains to be of length 1900mm measured from where the chain attaches to the sled to where it meets the gear.
+* **Advanced -> Test Feedback System** - Run a small test shape while monitoring the feedback system performance. The results of the test are displayed in a popup
+* **Advanced -> Wipe EEPROM** - Erase the calibration values held by the machine in the Arduino's internal memory. These values are not erased by flashing new firmware or by disconnecting power.
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Actions.JPG)
