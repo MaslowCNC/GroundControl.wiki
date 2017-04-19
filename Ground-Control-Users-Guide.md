@@ -22,9 +22,13 @@ Cuts are drawn on the canvas as solid lines. When the machine will re-position b
 ![gcode preview](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Gcode.JPG)
 
 # Machine Control
-Maslow can be manually moved around the work area using the arrow and home keys in the machine control area. The distance moved is controlled by clicking the **Dist to move** button. The **Z-Out** and **Z-In** buttons will raise and lower the z-axis if one is attached. The open file can be run by pressing the **Run** button, and the machine can be stopped by pressing the **Stop** button. While the **Stop** button halts the machine immediately and exits the G-code being executed, the pause **||** button halts the machine after it finishes the executing the current line of G-code allowing the program to be easily resumed by pressing the **Run** button again. The **<<10**, **<1**, **1>**, and **10>>** buttons will jump forward or backwards by 10 lines of code allowing the program to be fast forwarded or resumed later.
+Maslow can be manually moved around the work area using the arrow and home keys in the machine control area. The distance moved is controlled by clicking the **Dist to move** button. The Z axis can be controlled using the "Z-Axis" button. The open file can be run by pressing the **Run** button, and the machine can be stopped by pressing the **Stop** button. While the **Stop** button halts the machine immediately and exits the G-code being executed, the pause **||** button halts the machine after it finishes the executing the current line of G-code allowing the program to be easily resumed by pressing the **Run** button again. The **<<10**, **<1**, **1>**, and **10>>** buttons will jump forward or backwards by 10 lines of code allowing the program to be fast forwarded or resumed later.
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MachineControls.JPG)
+
+The Z-Axis popup (accessed by clicking the Z-Axis button) controls the z-axis if one is attached. The **Z-In** and **Z-Out** buttons move the z-axis in and out by the distance set in the distance listed and by the units listed. To change either the distance or units, click their respective buttons. The **Define Zero** button sets the zero height for the z-axis (usually the surface of the wood), and the **Done** button closes the popup.
+
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Z-Axis%20Controls.JPG)
 
 # Machine Feedback
 The current machine position is displayed in the digital position readout. The connection status is indicated, and if a program is being run, the current line number and the percentage that the file is complete is indicated. An overview of commands being sent to the machine are visible in the command log.
