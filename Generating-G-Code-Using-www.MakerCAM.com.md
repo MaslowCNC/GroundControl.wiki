@@ -5,3 +5,21 @@ The G-Code files that Ground Control opens are an industry standard which has be
 ### Step 1: Open MakerCAM
 
 Navigate to [www.MakerCAM.com](www.MakerCAM.com) in your browser.
+
+{navigate to makerCAM picture}
+
+### Step 2: Open a file
+
+Open a .svg file file by clicking **File -> Open SVG File** in MakerCAM. For this demonstration we're going to be using the .svg files of Maslow itself which you can download [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip). Be sure to extract the files from the zipped folder before opening one. 
+
+Note: MakerCAM can only work with .svg files which are a common graphic design file type. To use other file types either convert them to .svg, or use a different CAM program which can open the file type you would like to use.
+
+{picture of opening file}
+
+### Step 3: Make sure the part looks right
+
+Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. For this demonstration we're going to be using the file AngleBrace4.svg
+
+{Picture of angle brace 3 open}
+
+### Step 4: Position the file
