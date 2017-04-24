@@ -23,3 +23,41 @@ Take a look at the part that is opened and make sure it looks right. What is sho
 {Picture of angle brace 3 open}
 
 ### Step 4: Position the file
+
+Where we position the file in MakerCAM is important. Notice how MakerCAM shows a darker cross. This cross will be the **Home** position when we load the file in Ground Control. It is commonly refereed to as "the origin" or as the xy point (0,0). 
+
+We will be able to move the design anywhere on the 4x8 sheet later by moving the router to a spot and pressing the "Set Home" button in Ground Control. When placing your parts in Ground Control, think about how you will want to place them on your sheet later. 
+
+You can move your design in MakerCAM by clicking on the line and dragging or rotate it by clicking **Edit -> Rotate Selected**
+
+### Step 5: Set up the cut
+
+Click on the line you would like to cut, then click **CAM -> Profile Operation**. This will open a popup with a number of options. These are:
+
+- **Tool Diameter** - The size of the bit you would like to use to cut
+- **Target Depth**  - How deep to cut, generally the thickness of the wood plus a little bit more to be sure to cut all the way through
+- **Inside/Outside** - Do you want to cut along the inside of the line or the outside of the line
+- **Safety Height**  - How far should the bit retract to be "safe" and out of the wood. Used when moving between cutting locations
+- **Stock Surface**  - The height of the surface of the wood. Generally always zero.
+- **Step Down** - How deep Maslow will cut with each pass
+- **Feed Rate** - How fast Maslow will move while cutting
+- **Plunge Rate** - How fast Maslow will move the z-axis
+- **Direction** - Which way Maslow will go around the part while cutting
+
+Learning the right settings for different materials is a bit of an art, and is something best learned through practice and experimentation. These settings are a good place to start. Change the thickness of wood and bit size to match your project.
+
+{picture of setting up cut}
+
+### Step 6: Generate G-code
+
+Generate g-code by clicking **CAM -> Calculate All**. This will generate the tool path that Maslow will follow to cut the part. Notice that we can see our settings in action here. The tool path is to the outside of the cut part, by 1/2 the size of our tool and it will circle the part counter clockwise at the speed we set stepping down the distance we specified each time.
+
+{picture of generating gcode}
+
+### Step 7: Save the file
+
+Now since everything looks right, we just need to save the file by clicking **CAM -> Export Gcode** to open the export gcode popup. Within this popup be sure to click **All**, then **Export Selected Toolpaths**. Only the selected toolpaths will be saved.
+
+{picture of export gcode}
+
+That's it, you've now generated G-code and are ready to open that file in Ground Control.
