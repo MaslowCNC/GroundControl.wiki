@@ -1,4 +1,4 @@
-##  How To Generate Gcode from a .svg File Using www.MakerCAM.com (in progress)
+##  How To Generate Gcode from a .svg File Using www.MakerCAM.com
 
 The G-Code files that Ground Control opens are an industry standard which has been around since the beginning of CNC technology. This means that there are thousands of different programs which can save g-code files. The one we're going to talk about here is a [website](www.MakerCAM.com). MakerCAM is a good place to get started generating gcode because it's online meaning you don't have to install anything to use it, and it's relatively simple. You may find that you quickly want a CAM program with more features, you can find a list of such programs [here](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs).
 
@@ -6,7 +6,7 @@ The G-Code files that Ground Control opens are an industry standard which has be
 
 Navigate to [www.MakerCAM.com](www.MakerCAM.com) in your browser.
 
-{navigate to makerCAM picture}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Navigate%20to%20MakerCAM.JPG)
 
 ### Step 2: Open a file
 
@@ -14,17 +14,19 @@ Open a .svg file file by clicking **File -> Open SVG File** in MakerCAM. For thi
 
 Note: MakerCAM can only work with .svg files which are a common graphic design file type. To use other file types either convert them to .svg, or use a different CAM program which can open the file type you would like to use.
 
-{picture of opening file}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/OpenSVG.JPG)
 
 ### Step 3: Make sure the part looks right
 
 Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. For this demonstration we're going to be using the file AngleBrace4.svg
 
-{Picture of angle brace 3 open}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/AngleBrace3Open.JPG)
 
 ### Step 4: Position the file
 
 Where we position the file in MakerCAM is important. Notice how MakerCAM shows a darker cross. This cross will be the **Home** position when we load the file in Ground Control. It is commonly refereed to as "the origin" or as the xy point (0,0). 
+
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Move%20and%20Rotate.JPG)
 
 We will be able to move the design anywhere on the 4x8 sheet later by moving the router to a spot and pressing the "Set Home" button in Ground Control. When placing your parts in Ground Control, think about how you will want to place them on your sheet later. 
 
@@ -45,19 +47,18 @@ Click on the line you would like to cut, then click **CAM -> Profile Operation**
 - **Direction** - Which way Maslow will go around the part while cutting
 
 Learning the right settings for different materials is a bit of an art, and is something best learned through practice and experimentation. These settings are a good place to start. Change the thickness of wood and bit size to match your project.
-
-{picture of setting up cut}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Set%20Up%20Cut.JPG)
 
 ### Step 6: Generate G-code
 
 Generate g-code by clicking **CAM -> Calculate All**. This will generate the tool path that Maslow will follow to cut the part. Notice that we can see our settings in action here. The tool path is to the outside of the cut part, by 1/2 the size of our tool and it will circle the part counter clockwise at the speed we set stepping down the distance we specified each time.
 
-{picture of generating gcode}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Generate%20Gcode.JPG)
 
 ### Step 7: Save the file
 
 Now since everything looks right, we just need to save the file by clicking **CAM -> Export Gcode** to open the export gcode popup. Within this popup be sure to click **All**, then **Export Selected Toolpaths**. Only the selected toolpaths will be saved.
 
-{picture of export gcode}
+![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Save%20Gcode.JPG)
 
 That's it, you've now generated G-code and are ready to open that file in Ground Control.
