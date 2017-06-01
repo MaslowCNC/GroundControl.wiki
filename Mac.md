@@ -37,3 +37,11 @@ Download the latest version of the Ground Control source code from [https://gith
 
 ### Step 7: Launch Ground Control
 Launch Ground Control using the command `python main.py` from within the Ground Control folder which contains the file main.py
+
+### Note: Possible Window Resize Error
+If the window doesn't repaint after being resized then it's possible you have pygame installed and being used as the Kivy Window Provider instead of SDL2 - you will see _"...[Window] Provider: pygame"_ in the startup messages. Fix is to run:  
+`pip uninstall kivy`  
+`pip uninstall pygame`  
+`USE_OSX_FRAMEWORKS=0 pip install --no-cache-dir kivy`  
+
+ 
