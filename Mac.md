@@ -3,7 +3,7 @@
 ## How to download and run the packaged version of Ground Control
 
 ### Step 1: Download Ground Control
-Download the latest version of Ground Control for Mac from the [releases page](https://github.com/MaslowCNC/GroundControl/releases). Use the .dmg version.
+Download the latest version of Ground Control for Mac from the [releases page](https://github.com/MaslowCNC/GroundControl/releases). Use the .dmg file.
 ![Download Package](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Mac.png)
 
 ### Step 2: Install Ground Control
