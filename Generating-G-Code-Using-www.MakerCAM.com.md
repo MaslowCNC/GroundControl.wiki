@@ -21,7 +21,7 @@ Note: MakerCAM can only work with .svg files which are a common graphic design f
 
 ### Step 3: Make sure the part looks right
 
-Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. For this demonstration we're going to be using the file AngleBrace4.svg
+Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. This demonstration was written using the file AngleBrace4.svg which is no longer part of the design, but the process is the same.
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/AngleBrace3Open.JPG)
 
