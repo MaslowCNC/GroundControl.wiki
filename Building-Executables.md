@@ -20,7 +20,7 @@ TODO
 
 ### Instructions to create an Android APK
 
-Download [Buildozer VM](https://kivy.org/#download), run in [VirtualBox](https://www.virtualbox.org/wiki/Downloads), password in "kivy".
+Download [Buildozer VM](https://kivy.org/#download), run in [VirtualBox](https://www.virtualbox.org/wiki/Downloads), VM password is "kivy".
 
 Upgrade Buildozer:
 
