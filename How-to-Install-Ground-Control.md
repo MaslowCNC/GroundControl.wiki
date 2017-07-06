@@ -11,3 +11,6 @@ Instructions to install Ground Control on Mac computers from either the installe
 
 ## Linux
 Instructions to install Ground Control on Linux computers including Raspberry Pi are [here](https://github.com/MaslowCNC/GroundControl/wiki/Linux).
+
+## Android
+Instructions to [install Ground Control on Android devices](https://github.com/MaslowCNC/GroundControl/wiki/Android).
