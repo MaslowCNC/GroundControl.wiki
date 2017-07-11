@@ -6,6 +6,8 @@ Note, this method does not work well for Raspberry Pi. See the Raspberry Pi inst
 ### Step 1: Install Kivy
 Install Kivy using by folowing the instructions found at [https://kivy.org/docs/installation/installation-linux.html](https://kivy.org/docs/installation/installation-linux.html)
 
+_NOTE: at this time Ground Control does **not** support Python3, so use Python2 instead_
+
 ### Step 2: Install PySerial
 Install the PySerial package by running the command `pip install pyserial`
 
