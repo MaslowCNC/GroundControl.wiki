@@ -1,5 +1,7 @@
 # Android
 
+**NOTE: Ground Control on Android will start, but there are issues when loading G-Code, so it is not considered a supported platform at this time**
+
 ## How to install Ground Control from the source
 
 ### Step 1: Run Buildozer
