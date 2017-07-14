@@ -1,3 +1,5 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Electronics/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software**
+
 # Installing Ground Control
 
 Ground Control is written in the Python programing language. Python is a programing language which runs on most computing platforms which means it's possible to run Ground Control on almost any hardware. For the most common operating systems like Mac and Windows compiled binaries are provided to make setting up your machine easier. You can always find the latest version of Ground Control on the [releases page](https://github.com/MaslowCNC/GroundControl/releases).
