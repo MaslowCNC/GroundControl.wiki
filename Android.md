@@ -1,3 +1,5 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Electronics/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software**
+
 # Android
 
 **NOTE: Ground Control on Android will start, but there are issues when loading G-Code, so it is not considered a supported platform at this time**
