@@ -1,3 +1,5 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Electronics/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software**
+
 # Linux
 
 ## How to install Ground Control from the source
