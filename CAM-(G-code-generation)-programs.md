@@ -1,3 +1,5 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Electronics/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software**
+
 | Name            | Free (yes/no):| Website:                                |  Notes:                                   |
 | ----------------|:-------------:|:---------------------------------------:|:-----------------------------------------:|
 | MakerCAM      |    Yes        | www.makercam.com                         | Good place to start, somewhat infuriating |
