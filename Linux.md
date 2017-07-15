@@ -90,5 +90,9 @@ For the standard Kivy Theme (with a replacement cursor), use the command
 ### Step 6: Launch Ground Control
 Launch Ground Control with the command `cd /home/sysop/GroundControl/ ` and `sudo python main.py`
 
+NOTE: to not run with sudo, try adding the user to the dialout and input groups
+
+    $ sudo usermod -a -G input,dialout myuser
+
 ### Step 7: More
 See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more information about how to do things like make Ground Control launch on startup turning your Raspberry Pi into a touch screen controller, or how to VNC into your Raspberry Pi.
