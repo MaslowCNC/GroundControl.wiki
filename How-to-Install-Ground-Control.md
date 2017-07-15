@@ -3,6 +3,7 @@ Step 1: Install Python 2.7 <https://www.python.org/download/releases/2.7/>
 Step 2: Confirm your python version.  Open the command prompt and type 
 
 `>python --version`
+
 Note: for Windows users press your Windows key, type cmd and hit enter. Then type c:\python27 and hit enter (this should be the default python27 install location). Then use the command shown above.
 
 You should then see something similar to this:
