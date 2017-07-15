@@ -2,7 +2,7 @@ Step 1: Install Python 2.7 <https://www.python.org/download/releases/2.7/>
 
 Step 2: Confirm your python version.  Open the command prompt and type 
 
-`>python --version`
+`python --version`
 
 You should then see something similar to this:
 
@@ -10,7 +10,7 @@ You should then see something similar to this:
 
 Note: For Windows users press your Windows key, type cmd and hit enter. Then type 
 
-`cd c:\python27
+`cd c:\python27`
 
 and hit enter (this should be the default python27 install location). Then use the command shown above. Else, you can python to PATH.
 Adding python to PATH: You can find out more information about that here: http://superuser.com/questions/143119/how-to-add-python-to-the-windows-path
