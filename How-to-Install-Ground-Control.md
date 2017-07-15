@@ -1,3 +1,6 @@
+**[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **[Software](https://github.com/MaslowCNC/Electronics/wiki)** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
+
+
 A computer with internet access is recommended for these next steps.
 
 Step 1: Install Python 2.7 <https://www.python.org/download/releases/2.7/>
@@ -65,4 +68,3 @@ If you have any questions or issues with this process please get in touch throug
 the forums at http://www.maslowcnc.com/forums/#!/dev . If you had any issues which you
 were able to resolve, please consider editing this wiki to correct the parts which
 were unclear.
-
