@@ -4,14 +4,12 @@ Step 2: Confirm your python version.  Open the command prompt and type
 
 `>python --version`
 
-Note: for Windows users press your Windows key, type cmd and hit enter. Then type c:\python27 and hit enter (this should be the default python27 install location). Then use the command shown above.
-
 You should then see something similar to this:
 
 `Python 2.7.11`
 
-If python does not open, it is most likely an issue with needing to add python to you PATH.
-You can find out more information about that here: http://superuser.com/questions/143119/how-to-add-python-to-the-windows-path
+Note: For Windows users press your Windows key, type cmd and hit enter. Then type cd c:\python27 and hit enter (this should be the default python27 install location). Then use the command shown above. Else you can python to PATH.
+Adding python to PATH: You can find out more information about that here: http://superuser.com/questions/143119/how-to-add-python-to-the-windows-path
 
 Step 3: Next, you need to install Kivy and Pyserial. Fortunately, python comes with a built in
 package manager which will install both of them for you. The python package manager is 
