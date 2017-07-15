@@ -14,7 +14,7 @@ This is a place meant to serve as a repository for information about the PC side
 * * [iOS]
 * [Windows](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
 
-### Computer Aided Design (CAN)
+### Computer Aided Design (CAD)
 * [List of CAD programs](https://github.com/MaslowCNC/GroundControl/wiki/CAD-(Computer-Aided-Design)-software-packages)
 * [Autodesk Fusion360](https://github.com/MaslowCNC/GroundControl/wiki/Fusion360-with-MaslowCNC)
 * [Easel]
