@@ -9,15 +9,15 @@
 * Advanced Component Paths: All part paths, Pockets for the Sled mounting bolts, the Rigid Router's own plastic sled, engraved angle braces.
 
 ### To be added:
-* More accurate machine settings (Feeds and Speeds) for all paths.
+* Optimal machine settings (Feeds and Speeds) for all paths.
 * Roundover cuts for the Advanced sled, using a V-Bit
-* Full 3D model of Assembled MaslowCNC
+* Full 3D model of an Assembled MaslowCNC
 
 ---
-## Fusion 360 Customizations/Scripts/Add-Ons:
-  
+## Fusion360 Customizations/Scripts/Add-Ons:
+
 ### To be Added:
-   * MaslowCNC's custom Router Bits Tool Definitions for Fusion360
+   * MaslowCNC's custom Router Bit Tool Definitions for Fusion360
    * Tested Router Bits Tool Definitions For Fusion360
    * Custom Post Processor
    * Optimized 2D Contour Machining Template
