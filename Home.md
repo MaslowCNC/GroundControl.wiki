@@ -1,12 +1,14 @@
 **MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
-
-
-### Welcome to the Software wiki!
+# Welcome to the Software wiki!
  
 This is a place meant to serve as a repository for information about the PC side software of the Maslow CNC. The forums provide a good place to chat and swap ideas, but as the conversation moves on information can be lost. The role of the wiki is to provide a place to preserve information which can be of use to future CNC builders.
 
 ---
-### Ground Control: 
+## Ground Control (GC): 
+  Ground Control is written in the Python programing language. Python is a programing language which runs on most computing platforms which means it's possible to run Ground Control on almost any hardware. For the most common operating systems like Mac and Windows compiled binaries are provided to make setting up your machine easier. You can always find the latest version of Ground Control on the [releases page](https://github.com/MaslowCNC/GroundControl/releases).
+  
+* [Ground Control Users Guide](https://github.com/MaslowCNC/GroundControl/wiki/Ground-Control-Users-Guide)
+### GC Installation Guides:
 * [Linux](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
 * * [Android](https://github.com/MaslowCNC/GroundControl/wiki/Android)
 * * [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
@@ -14,14 +16,16 @@ This is a place meant to serve as a repository for information about the PC side
 * * [iOS]
 * [Windows](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
 
-### Computer Aided Design (CAD)
+## Computer Aided Design (CAD)
 * [List of CAD programs](https://github.com/MaslowCNC/GroundControl/wiki/CAD-(Computer-Aided-Design)-software-packages)
 * [Autodesk Fusion360](https://github.com/MaslowCNC/GroundControl/wiki/Fusion360-with-MaslowCNC)
 * [Easel]
 * [SketchUp]
 * [Q-CAD]
 
-### Computer Aided Machining (CAM)
+Interesting 3rd Party Example [Project Websites](https://github.com/MaslowCNC/GroundControl/wiki/Project-Websites)
+ 
+## Computer Aided Machining (CAM)
 * [List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs)
 * [Autodesk Fusion360](https://github.com/MaslowCNC/GroundControl/wiki/Fusion360-with-MaslowCNC)
 * [Easel]
