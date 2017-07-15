@@ -27,7 +27,6 @@ This is a place meant to serve as a repository for information about the PC side
 * [Easel]
 * [JSCut]
 * [Heeks CAD]
-* [MakerCam.com]
+* [MakerCam](https://github.com/MaslowCNC/GroundControl/wiki/Generating-G-Code-Using-www.MakerCAM.com)
 * [PyCAM]
 * [VCarve/Aspire]
-
