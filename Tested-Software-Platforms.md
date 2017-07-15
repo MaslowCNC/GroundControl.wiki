@@ -1,4 +1,4 @@
-**MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
+**[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **[Software](https://github.com/MaslowCNC/Electronics/wiki)** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 
 Platforms tested to run the Ground Control software. The goal is to support all reasonably modern version of Windows, Mac, and Linux. Support for older computers is nice because using an old computer as a dedicated CNC router controller is a good way to get a free controller and prevent some e-waste, however sometimes finding the right drivers for older hardware can be tricky.
