@@ -1,4 +1,4 @@
-Step 1: Install Python 2.7
+Step 1: Install Python 2.7 <https://www.python.org/download/releases/2.7/>
 
 Step 2: Confirm your python version.  Open the command prompt and type 
 
