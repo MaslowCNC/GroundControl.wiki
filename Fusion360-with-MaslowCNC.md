@@ -1,7 +1,17 @@
 **MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **Software** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
-
+---
 ### [Unofficial Fusion360 MaslowCNC Parts File](https://github.com/MaslowCNC/Mechanics/blob/master/Fusion360%20Parts%20Layout.md)
+This Includes:
+* Parts Sketch, suitable for cutting all parts from a single piece of Plywood.
+* Seperate 'extrusions' for each part
+* Simple Component Paths: The Bare minimum to make the shapes and cuts necessary for the MaslowCNC parts.
+* Advanced Component Paths: All part paths, Pockets for the Sled mounting bolts, the Rigid Router's own plastic sled, engraved angle braces.
 
+To be added:
+* More accurate machine settings (Feeds and Speeds) for all paths.
+* Roundover cuts for the Advanced sled, using a V-Bit
+* Full 3d model of Assembled MaslowCNC
+---
 ### Fusion 360 Customizations/Scripts/Add-Ons:
   
 ### To be Added:
