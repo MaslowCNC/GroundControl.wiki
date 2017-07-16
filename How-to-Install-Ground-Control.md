@@ -1,6 +1,6 @@
 **[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **[Software](https://github.com/MaslowCNC/GroundControl/wiki)** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
-
+Note: This page was created in the mistaken belief that there wasn't one.  The original installation pages (one for each operating system) are better.  [GroundControl wiki home](https://github.com/MaslowCNC/GroundControl/wiki)
 
 A computer with internet access is recommended for these next steps.
 
