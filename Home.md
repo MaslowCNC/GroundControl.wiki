@@ -12,7 +12,7 @@ This is a place meant to serve as a repository for information about the PC side
 ### GC Installation Guides:
 * [Linux](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
 * * [Android (currently not working)](https://github.com/MaslowCNC/GroundControl/wiki/Android)
-* * [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
+* * [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi)
 * [MacOS](https://github.com/MaslowCNC/GroundControl/wiki/Mac)
 * * [iOS]
 * [Windows](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
