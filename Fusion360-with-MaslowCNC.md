@@ -26,7 +26,7 @@ To help people begin using Fusion360 with MaslowCNC we've created:
    
 ### To be Added:
    * Common Router Bit [Tool Definitions] for Fusion360
-   * [Customized Post Processor] for MaslowCNC
+   * Customized [Post Processor] to optimize G-Code for MaslowCNC
    * Optimized [2D Contour machining template] for MaslowCNC
    * Optimized [2D Pocket machining template] for MaslowCNC
 
