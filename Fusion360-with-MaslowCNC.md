@@ -6,7 +6,7 @@ To help people begin using Fusion360 with MaslowCNC we've created:
   
 ## [Unofficial Fusion360 MaslowCNC Parts File](https://github.com/MaslowCNC/Mechanics/blob/master/Fusion360%20Parts%20Layout.md)
 
- The intent is to serve as a decent starting point for creating your own designs by demonstrating how the MaslowCNC frame parts are modeled, laid out for machining, and the individual machine paths needed to create each part. Hopefully, by following how this file is organized, and reading up on how Fusion360 works, you'll more quickily be able to use it as a design source for your MaslowCNC projects. 
+ The intent is to serve as a decent starting point for creating your own designs by demonstrating how the MaslowCNC frame parts are modeled and laid out for machining, and what individual machine paths are described to create each part. Hopefully, by studtying how this file is organized, and reading up on how Fusion360 works, you'll more quickily be able to use it as a design source for your MaslowCNC projects. 
 
 ### Includes:
 * Parts Sketch, suitable for cutting all parts from a single piece of (4x8) plywood.
