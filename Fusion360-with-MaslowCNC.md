@@ -25,11 +25,10 @@ To help people begin using Fusion360 with MaslowCNC we've created:
   Fusion360 includes the ability to script aspects of the design process, describe specific tool and machine settings and generally customize itself to the machines you are using. This section is intended to provide some specific customizations that have been found to be useful for using Fusion360 with MaslowCNC.
    
 ### To be Added:
-   * MaslowCNC's custom router bit Tool Definitions for Fusion360
-   * Tested router bits Tool Definitions For Fusion360
-   * Custom Post Processor
-   * Optimized 2D Contour machining template
-   * Optimized 2D Pocket machining template
+   * Common Router Bit [Tool Definitions] for Fusion360
+   * [Customized Post Processor] for MaslowCNC
+   * Optimized [2D Contour machining template] for MaslowCNC
+   * Optimized [2D Pocket machining template] for MaslowCNC
 
 ### Alternative GRBL Post Processor
 
