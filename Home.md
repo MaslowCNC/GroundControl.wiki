@@ -10,11 +10,11 @@ This is a place meant to serve as a repository for information about the PC side
   
 * [Ground Control Users Guide](https://github.com/MaslowCNC/GroundControl/wiki/Ground-Control-Users-Guide)
 ### GC Installation Guides:
-* [Linux](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
-* * [Android (currently not working)](https://github.com/MaslowCNC/GroundControl/wiki/Android)
-* * [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi)
+* [Android (currently not working)](https://github.com/MaslowCNC/GroundControl/wiki/Android)
+* [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi)
+* [All other Linux](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
 * [MacOS](https://github.com/MaslowCNC/GroundControl/wiki/Mac)
-* * [iOS]
+* [iOS]
 * [Windows](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
   
 ---
