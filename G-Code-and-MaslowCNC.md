@@ -6,22 +6,9 @@
 ---
 ### MaslowCNC recognized G Code instructions.
 * [MaslowCNC Instruction Set]
-
----
-### grbl
-
-  From the grbl wiki:
->   "Grbl is a free, open source, high performance software for controlling the motion of machines that move, that make things, or that make things move, and will run on a straight Arduino. If the maker movement was an industry, Grbl would be the industry standard.
->   
->   Most open source 3D printers have Grbl in their hearts. It has been adapted for use in hundreds of projects including laser cutters, automatic hand writers, hole drillers, graffiti painters and oddball drawing machines. Due to its performance, simplicity and frugal hardware requirements Grbl has grown into a little open source phenomenon."
   
-  MaslowCNC is API compatible with grbl, a commonly used cnc firmware and can receive G Code sent via many applications, not exclusively via MaslowCNC's Ground Control application.
- 
-* [GRBL Wiki](https://github.com/gnea/grbl/wiki)
-
 ---
 ### G Code Links
-  
 * [G Code Wikipedia](https://en.wikipedia.org/wiki/G-code)
 * [G Code Quick Reference](http://linuxcnc.org/docs/html/gcode.html)
 * [G Code Visualizer](https://nraynaud.github.io/webgcode/)
