@@ -28,6 +28,7 @@ This is a place meant to serve as a repository for information about the PC side
 Interesting 3rd Party Example [Project Websites](https://github.com/MaslowCNC/GroundControl/wiki/Project-Websites)
  
 ## Computer Aided Machining (CAM)
+* [G Code and MaslowCNC](https://github.com/MaslowCNC/GroundControl/wiki/G-Code-and-MaslowCNC)
 * [List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs)
 * [Autodesk Fusion360](https://github.com/MaslowCNC/GroundControl/wiki/Fusion360-with-MaslowCNC)
 * [Easel]
