@@ -4,7 +4,7 @@
 # Linux
 
 ## How to install Ground Control from the source
-Note, this method does not work well for Raspberry Pi. See the Raspberry Pi instructions below.
+Note, this method does not work well for Raspberry Pi. See the Raspberry Pi instructions [here](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi).
 
 ### Step 1: Install Kivy
 Install Kivy using by folowing the instructions found at [https://kivy.org/docs/installation/installation-linux.html](https://kivy.org/docs/installation/installation-linux.html)
