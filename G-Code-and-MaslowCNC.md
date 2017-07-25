@@ -5,8 +5,15 @@
   
 ---
 ### MaslowCNC recognized G Code instructions.
-* [MaslowCNC Instruction Set]
-  
+* G00
+* G01
+* G02
+* G03
+* G10
+* G20
+* G21
+* G90
+* G91
 ---
 ### G Code Links
 * [G Code Wikipedia](https://en.wikipedia.org/wiki/G-code)
