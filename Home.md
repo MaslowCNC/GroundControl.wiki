@@ -25,7 +25,7 @@ This is a place meant to serve as a repository for information about the PC side
 * [SketchUp]
 * [Q-CAD]
 
-Interesting 3rd Party Example [Project Websites](https://github.com/MaslowCNC/GroundControl/wiki/Project-Websites)
+Interesting 3rd Party Example [Project Websites](https://github.com/MaslowCNC/CommunityGarden/wiki/3rd-Party-CNC-Project-Sites)
  
 ## Computer Aided Machining (CAM)
 * [G Code and MaslowCNC](https://github.com/MaslowCNC/GroundControl/wiki/G-Code-and-MaslowCNC)
