@@ -5,15 +5,16 @@
   
 ---
 ### MaslowCNC recognized G Code instructions.
-* G00
-* G01
-* G02
-* G03
-* G10
-* G20
-* G21
-* G90
-* G91
+* GCode | Description
+* G00 | Rapid Move
+* G01 | Linear Move
+* G02 | Arc Move
+* G03 | Arc Move
+* G10 | Set Tool Table, Coordinate System
+* G20 | Set Units
+* G21 | Set Units
+* G90 | Distance Mode
+* G91 | Distance Mode
 ---
 ### G Code Links
 * [G Code Wikipedia](https://en.wikipedia.org/wiki/G-code)
