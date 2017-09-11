@@ -54,11 +54,14 @@ Click on the line you would like to cut, then click **CAM -> Profile Operation**
 - **Direction** - Which way Maslow will go around the part while cutting
 
 Learning the right settings for different materials is a bit of an art, and is something best learned through practice and experimentation. These settings are a good place to start. Change the thickness of wood and bit size to match your project.
+
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Set%20Up%20Cut.JPG)
 
 ### Step 6: Generate G-code
 
 Generate g-code by clicking **CAM -> Calculate All**. This will generate the tool path that Maslow will follow to cut the part. Notice that we can see our settings in action here. The tool path is to the outside of the cut part, by 1/2 the size of our tool and it will circle the part counter clockwise at the speed we set stepping down the distance we specified each time.
+
+**Note:** It you would like to add tabs to hold your parts in place while they are being cut, now is the time to do so. If you would like to add tabs, do so by selecting all the parts you want to add tabs to and clicking **CAM -> Add Tabs To Selected**
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Generate%20Gcode.JPG)
 
