@@ -18,6 +18,10 @@ Note both the login and password are lower-case
 ### Step 4: Connect to the internet
 Connect your Pi to the internet by plugging in an Ethernet port or by following [these instructions](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis) to connect to wifi from the command line.
 
+If you have an issue, try a hint from the KivyFAQ (see bottom of this document), and to set the SSID and password, 
+
+`sudo pipaos-setwifi ssid passphrase` then reboot.
+
 ### Step 3: Install Kivy
 As of this writing the current version of KivyPi does not actually come with Kivy installed for python 2 which seems like an oversight. Install Kivy with the commands:
 
