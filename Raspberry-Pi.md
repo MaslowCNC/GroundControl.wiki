@@ -50,7 +50,7 @@ Repeat the process for root.
 Install PySerial with the command `sudo apt-get install python-serial`
 
 ### Step 5: Download Ground Control
-Download Ground Control with the command `git clone https://github.com/MaslowCNC/GroundControl.git`
+Download Ground Control with the command `git clone https://www.github.com/MaslowCNC/GroundControl.git`
 
 ### Step 5a: Configure Kivy theme to correct mouse click position
 Backup the existing theme file with the command
