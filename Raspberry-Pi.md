@@ -84,12 +84,12 @@ where myuser is the userID you use to run GroundControl.  myuser would be sysop 
 See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more information about how to do things like make Ground Control launch on startup turning your Raspberry Pi into a touch screen controller, or how to VNC into your Raspberry Pi.
 
 One option to run GroundControl can be to define a small script in our home directory, (for example: gc)
-
+<
     # gc - GroundControl Startup script
     cd /home/sysop/GroundControl
     python main.py
     cd
-
+>
 If you want it to run with sudo, use 'sudo python main.py' instead of the above 'python main.py'
 
 To update GroundControl to the latest version, you can use a similar script, gc-update which contains
@@ -103,10 +103,10 @@ For example, to get a new updated GroundControl, from the home directory of syso
      $ sh gc-update
 
 The directory GroundControl.old is there for a temporary safeguard.  If it fails, delete the partially installed Ground Control and put the old one back into place.
-
+<
     rm -rf GroundControl
     mv GroundControl.old GroundControl
-
+>
 To start GroundControl using the gc script, from the sysop home directory command line, issue:
 
     $ sh gc
