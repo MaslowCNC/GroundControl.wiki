@@ -85,7 +85,7 @@ See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more informati
 
 One option to run GroundControl can be to define a small script in our home directory, (for example: gc)
 
->    # gc - GroundControl Startup script
+    gc - GroundControl Startup script
 >    cd /home/sysop/GroundControl
 >    python main.py
 >    cd
@@ -94,7 +94,7 @@ If you want it to run with sudo, use 'sudo python main.py' instead of the above 
 
 To update GroundControl to the latest version, you can use a similar script, gc-update which contains
 
->    # gc-update - GroundControl Update script
+    gc-update - GroundControl Update script
 >    rm -rf GroundControl.old
 >    mv GroundControl GroundControl.old
 >    git clone https://www.github.com/MaslowCNC/GroundControl.git
