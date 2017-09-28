@@ -95,14 +95,14 @@ If you want it to run with sudo, use 'sudo python main.py' instead of the above 
 
 To update GroundControl to the latest version, you can use a similar script, gc-update which contains
   
-  rm -rf GroundControl.old
-  mv GroundControl GroundControl.old
-  git clone https://www.github.com/MaslowCNC/GroundControl.git
+  `rm -rf GroundControl.old`
+  `mv GroundControl GroundControl.old`
+  `git clone https://www.github.com/MaslowCNC/GroundControl.git`
 
 For example, to get a new updated GroundControl, from the home directory of sysop issue:
   sh gc-update
 
-The directory GroundControl.old is there for a temporary safeguard.  If it fails, delete the partially installed Ground Control (rm -rf GroundControl) and put the old one back into place (mv GroundControl.old GroundControl)
+The directory GroundControl.old is there for a temporary safeguard.  If it fails, delete the partially installed Ground Control (`rm -rf GroundControl`) and put the old one back into place (`mv GroundControl.old GroundControl`)
 
 To start GroundControl using the gc script, from the sysop home directory command line, issue:
-  sh gc
+  `sh gc`
