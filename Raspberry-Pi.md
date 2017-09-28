@@ -74,9 +74,35 @@ For the standard Kivy Theme (with a replacement cursor), use the command
 ### Step 6: Launch Ground Control
 Launch Ground Control with the command `cd /home/sysop/GroundControl/ ` and `sudo python main.py`
 
-NOTE: to not run with sudo, try adding the user to the dialout and input groups
+NOTE: To not run with sudo, try adding the user to the dialout and input groups 
 
     $ sudo usermod -a -G input,dialout myuser
 
+where myuser is the userID you use to run GroundControl.  myuser would be sysop if running as user sysop.
+
 ### Step 7: More
 See the [KivyPie FAQ](http://kivypie.mitako.eu/kivy-faq.html) for more information about how to do things like make Ground Control launch on startup turning your Raspberry Pi into a touch screen controller, or how to VNC into your Raspberry Pi.
+
+One option to run GroundControl can be to define a small script in our home directory, (for example: gc)
+
+gc contains
+  #
+  cd /home/sysop/GroundControl
+  python main.py
+  cd
+
+If you want it to run with sudo, use 'sudo python main.py' instead of the above 'python main.py'
+
+To update GroundControl to the latest version, you can use a similar script, gc-update which contains
+  
+  rm -rf GroundControl.old
+  mv GroundControl GroundControl.old
+  git clone https://www.github.com/MaslowCNC/GroundControl.git
+
+For example, to get a new updated GroundControl, from the home directory of sysop issue:
+  sh gc-update
+
+The directory GroundControl.old is there for a temporary safeguard.  If it fails, delete the partially installed Ground Control (rm -rf GroundControl) and put the old one back into place (mv GroundControl.old GroundControl)
+
+To start GroundControl using the gc script, from the sysop home directory command line, issue:
+  sh gc
