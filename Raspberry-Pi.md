@@ -72,7 +72,10 @@ For the standard Kivy Theme (with a replacement cursor), use the command
     sudo cp ~/GroundControl/Images/ArrowTheme.png /usr/local/lib/python2.7/dist-packages/kivy/data/images/defaulttheme-0.png
 
 ### Step 6: Launch Ground Control
-Launch Ground Control with the command `cd /home/sysop/GroundControl/ ` and `sudo python main.py`
+Launch Ground Control with the command 
+
+    cd /home/sysop/GroundControl/  
+    sudo python main.py   
 
 NOTE: To not run with sudo, try adding the user to the dialout and input groups 
 
