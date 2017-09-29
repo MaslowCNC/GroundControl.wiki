@@ -25,11 +25,9 @@ If you have an issue, try a hint from the [KivyFAQ](http://kivypie.mitako.eu/kiv
 ### Step 3: Install Kivy
 As of this writing the current version of KivyPi does not actually come with Kivy installed for python 2 which seems like an oversight. Install Kivy with the commands:
 
-`sudo apt-get update`
-
-`sudo apt-get install python2-kivypie`
-
-`sudo ln -sf /usr/bin/python2 /usr/bin/kivy`
+    sudo apt-get update   
+    sudo apt-get install python2-kivypie  
+    sudo ln -sf /usr/bin/python2 /usr/bin/kivy  
 
 ### Step 3a: Configure Kivy (correct double inputs)
 To remedy double-typing of characters and double-clicking of buttons when using a USB HID input device (keyboard/mouse) edit the Kivy ini file with the following command:
