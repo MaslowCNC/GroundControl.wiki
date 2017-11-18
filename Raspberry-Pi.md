@@ -51,6 +51,8 @@ Repeat the process for root.
 ### Step 4: Install PySerial
 Install PySerial with the command `sudo apt-get install python-serial`
 
+Update PySerial with the command `sudo pip install --upgrade pyserial`
+
 ### Step 5: Download Ground Control
 Download Ground Control with the command `git clone https://www.github.com/MaslowCNC/GroundControl.git`
 
