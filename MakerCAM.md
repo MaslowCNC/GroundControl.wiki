@@ -64,7 +64,7 @@ Generate g-code by clicking **CAM -> Calculate All**. This will generate the too
 **Note:** If you would like to add tabs to hold your parts in place while they are being cut, now is the time to do so. Simply select all the parts you want to add tabs to and click **CAM -> Add Tabs To Selected**
 A window will pop up with the following options:
 - **tab spacing (in)** - How far apart the tabs will be along each cut path
-- **tab width(in)** - How wide each tab will be (when determining your ideal tab width don't forget to account for the size of your bit. A quarter inch (.25") tab may be cut clean through using a quarter inch (.25") bit).
+- **tab width(in)** - How wide each tab will be (when determining your ideal tab width don't forget to account for the size of your bit. A quarter inch (.25") tab may be cut clean through using a quarter inch (.25") bit.  So if you are using a quarter inch bit, add a quarter inch to whatever width you want the tab to be.  If you want a tab to be a quarter inch wide (wide as in along the route of the cutting) then enter half inch (.50").
 - **tab height (in)** - How tall the tab will be (ideally this number will coincide with the depth of cuts and material thickness you set in **CAM -> Profile Operation**. Not accounting for these and your router may stop to adjust its bit height on every pass).
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Generate%20Gcode.JPG)
