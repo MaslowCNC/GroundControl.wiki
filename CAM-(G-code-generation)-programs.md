@@ -11,3 +11,4 @@
 | Easel         |    Yes        | http://easel.inventables.com/            | Cross platform web based CAM. Large community of users for help  |
 | VCarve / Aspire |     No        | http://www.vectric.com/products/compare.html   | Success using "Intelicam GCode" as the post processor. More experimenting needed testing GRBL options  |
 |    LaserWeb     |     Yes       |https://laserweb.github.io/LaserWeb4/dist/      |Online or offline, Windows, Linux, Mac. Opens .DXF and .SVG files|
+|    FreeCAD     |     Yes       |https://www.freecadweb.org/      |Offline CAD/CAM, Windows, Linux, Mac. Under Development, so expect bugs. Forum friendly and helpfull|
