@@ -16,7 +16,18 @@ This is a place meant to serve as a repository for information about the PC side
 * [MacOS](https://github.com/MaslowCNC/GroundControl/wiki/Mac)
 * [iOS]
 * [Windows](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
-  
+
+### GC on slow machines:
+If you have a slow machine and you notice that some of the dialog boxes in ground control don't dismiss when you click close, then you might try decreasing the animation frame rate in Kivy by editing
+
+~/.kivy/config.ini
+```
+[graphics]
+maxfps=10
+```
+
+The default setting is 60.  I don't notice much difference other than things work
+
 ---
 ## Computer Aided Design (CAD)
 * [List of CAD programs](https://github.com/MaslowCNC/GroundControl/wiki/CAD-(Computer-Aided-Design)-software-packages)
