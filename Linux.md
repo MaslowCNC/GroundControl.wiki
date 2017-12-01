@@ -14,6 +14,8 @@ _NOTE: at this time Ground Control does **not** support Python3, so use Python2 
 ### Step 2: Install PySerial
 Install the PySerial package by running the command `pip install pyserial`
 
+On Debian/Ubuntu distros you may be able to install pySerial using `sudo apt-get install python-serial`
+
 ### Step 3: Download the Source Code
 Download a copy of the Ground Control source code from [https://github.com/MaslowCNC/GroundControl](https://github.com/MaslowCNC/GroundControl) using the **"clone or download"** button on the right side.
 ![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.JPG)
