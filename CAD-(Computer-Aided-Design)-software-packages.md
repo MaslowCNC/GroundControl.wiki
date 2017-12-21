@@ -10,5 +10,7 @@
 
 Less formatted but informative -
 
-https://www.evernote.com/l/AkWfSfiCvrdK86JQNSPcpPneMJ9ujYmJQuE
+https://all3dp.com/1/best-free-cad-software-2d-3d-cad-programs-design/
+
+
 
