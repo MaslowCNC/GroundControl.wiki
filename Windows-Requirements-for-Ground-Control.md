@@ -12,6 +12,19 @@ The Update Servers have been taken off line so updates are no longer possible.
 
 Because of this getting XP to work is cumbersome at best and unsupported.
 
+Windows Vista was released November 2006
+
+Windows 7 was released October 2009
+
+Windows 8 was released August 1st 2012
+
+Windows 8.1 was released April 8th 2014
+
+Windows 10 was released July 29th 2015 
+
+All but Windows 10 are End Of Life as of February 2018
+
+What does End Of Life mean?  
 
 
 
