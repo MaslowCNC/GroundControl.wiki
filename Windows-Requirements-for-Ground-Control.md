@@ -26,6 +26,11 @@ All but Windows 10 are End Of Life as of February 2018
 
 What does End Of Life mean?  
 
+Historically Windows offers 5 years of full support and an additional 5 years of what you could call security updates.  Basically a 10 year cycle.After that the servers have been taken offline to get updates, making updates unavailable.
+
+What are the risks of using operating systems beyond EOL?
+
+
 
 
 
