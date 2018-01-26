@@ -11,7 +11,7 @@ If you'd like to see an instructional video of the content from this page, pleas
 
 ### Step 1: Open MakerCAM
 
-Navigate to [www.MakerCAM.com](www.MakerCAM.com) in your browser.
+Navigate to [www.MakerCAM.com](http://www.MakerCAM.com) in your browser.
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/Navigate%20to%20MakerCAM.JPG)
 
