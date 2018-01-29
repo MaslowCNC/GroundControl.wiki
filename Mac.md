@@ -19,7 +19,7 @@ Launch Ground Control by right clicking the icon in your applications folder and
 
 You do not need to do any more steps to use Ground Control to control your machine. If you want to work on actively developing and improving Ground Control you can follow the steps below to run it from the source code.
 
-## Install and run Ground Control from the source
+## Install and run Ground Control from the source (for Development) 
 
 ### Step 1: Install Homebrew 
 Install Homebrew by the command `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` in the command prompt.
