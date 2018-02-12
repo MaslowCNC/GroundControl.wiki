@@ -25,7 +25,9 @@ Note: MakerCAM can only work with .svg files which are a common graphic design f
 
 ### Step 3: Make sure the part looks right
 
-Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. This demonstration was written using the file AngleBrace4.svg which is no longer part of the design, but the process is the same. Due to how certain programs scale .svg files; you may need to change the "SVG Import Default Resolution (px/inch)" setting in MakerCam. This setting can be found in Edit menu under Edit Preferences. An easy way to confirm your settings are correct is to import the "6 Inch Square Test Shape.svg" file from the Maslow Design Files package (AllPartsSVG.zip) you downloaded, each grid line in MakerCam is 1 inch or 1 cm depending on the units selected. 
+Take a look at the part that is opened and make sure it looks right. What is shown on the screen is the part exactly as Maslow will cut it. This demonstration was written using the file AngleBrace4.svg which is no longer part of the design, but the process is the same. 
+
+Due to how certain programs scale .svg files, you may need to change the "SVG Import Default Resolution (px/inch)" setting in MakerCam. This setting can be found in Edit menu under Edit Preferences. An easy way to confirm your settings are correct is to import the "6 Inch Square Test Shape.svg" file from the Maslow Design Files package (AllPartsSVG.zip) you downloaded, each grid line in MakerCam is 1 inch or 1 cm depending on the units selected. 
 
 ![](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/MakerCAM/AngleBrace3Open.JPG)
 
