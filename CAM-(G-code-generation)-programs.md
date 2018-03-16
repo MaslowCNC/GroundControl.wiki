@@ -8,7 +8,8 @@
 | Heeks CAD     |    No         | https://sites.google.com/site/heekscad/  | Slightly more advanced than JScut, offline    |
 | Fusion 360    |    Yes        | https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-activate-start-up-or-educational-licensing-for-Fusion-360.html | Windows only. Proprietary, requires constant internet connection. Cloud based, must store files on cloud. Can't store files locally--Defective by design|
 | PyCAM         |    Yes        | http://pycam.sourceforge.net             | Cross platform. Reasonably powerful but simple. Works well with .svg files from Inkscape.|
-| Easel         |    Yes        | http://easel.inventables.com/            | Cross platform web based CAM. Large community of users for help  |
+| Easel         |    Yes        | http://easel.inventables.com/            | Cross platform web based CAM from SVG imports. Large community of users for help  |
 | VCarve / Aspire |     No        | http://www.vectric.com/products/compare.html   | Success using "Intelicam GCode" as the post processor. More experimenting needed testing GRBL options  |
 |    LaserWeb     |     Yes       |https://laserweb.github.io/LaserWeb4/dist/      |Online or offline, Windows, Linux, Mac. Opens .DXF and .SVG files|
-|    FreeCAD     |     Yes       |https://www.freecadweb.org/      |Offline CAD/CAM, Windows, Linux, Mac. Under Development, so expect bugs. Forum friendly and helpfull|
+|    FreeCAD     |     Yes       |https://www.freecadweb.org/      |Offline CAD/CAM, Windows, Linux, Mac. Under Development, so expect bugs. Forum friendly and helpful|
+| BlenderCAM     | Yes | http://blendercam.blogspot.cz/ | Cross-platform, powerful, but development seems dormant. |
