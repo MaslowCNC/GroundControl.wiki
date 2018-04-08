@@ -7,15 +7,15 @@
 
 ### Step 1: Download
 Download the latest Windows version of Ground Control from https://github.com/MaslowCNC/GroundControl/releases.
-![Download for Windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Windows.JPG)
+![Download for Windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Windows.jpg)
 
 ### Step 2: Extract
 Extract the zipped folder
-![Unzip the files](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Unzip.JPG)
+![Unzip the files](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Unzip.jpg)
 
 ### Step 3: Launch Ground Control
 Launch Ground Control by clicking the "Launch Ground Control" shortcut. Check back regularly, new versions of Ground Control will be released weekly.
-![Launch windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Windows.JPG)
+![Launch windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Windows.jpg)
 
 That's it! You are done. No need to keep reading down unless you want to run Ground Control directly from the source code.
 
