@@ -17,7 +17,23 @@ Install Ground Control by moving it into your applications folder.
 Launch Ground Control by right clicking the icon in your applications folder and selecting "Open". You can also launch Ground Control by double clicking the icon, but you may see a security warning which won't let you run the program.
 ![launch mac](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Ground%20Control.png)
 
+### Step 4: Connect to Maslow
+
+The first time you open Ground Control you will need to tell it how to connect to your machine. Click **Actions** in the top left corner of the screen, click the **Ports** drop down to select the same port you chose when uploading the firmware, then press **Connect**. Your choice will be remembered so you do not need to do this step again.
+
+![choose a port](https://raw.githubusercontent.com/MaslowCNC/GroundControl/master/Documentation/Choose%20Port.png)
+
 You do not need to do any more steps to use Ground Control to control your machine. If you want to work on actively developing and improving Ground Control you can follow the steps below to run it from the source code.
+
+
+
+
+
+---
+
+
+
+
 
 ## Install and run Ground Control from the source (for Development) 
 
