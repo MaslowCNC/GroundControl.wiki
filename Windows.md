@@ -14,10 +14,18 @@ Extract the zipped folder
 ![Unzip the files](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Unzip.jpg)
 
 ### Step 3: Launch Ground Control
-Launch Ground Control by clicking the "Launch Ground Control" shortcut. Check back regularly, new versions of Ground Control will be released weekly.
+Launch Ground Control by clicking the "Launch Ground Control" shortcut. Check back regularly, new versions of Ground Control will be released every other week.
 ![Launch windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Launch%20Windows.jpg)
 
+### Step 4: Connect to Maslow
+
+The first time you open Ground Control you will need to tell it how to connect to your machine. Click **Actions** in the top left corner of the screen, click the **Ports** drop down to select the same port you chose when uploading the firmware, then press **Connect**. Your choice will be remembered so you do not need to do this step again.
+
+![choose a port](https://raw.githubusercontent.com/MaslowCNC/GroundControl/master/Documentation/Choose%20Port.png)
+
 That's it! You are done. No need to keep reading down unless you want to run Ground Control directly from the source code.
+
+---
 
 # How to install and run Ground Control from the source code
 Ground Control is built using the 2.7.x version of the python language. 2.7 was chosen 
