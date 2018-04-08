@@ -38,7 +38,7 @@ Install PySerial with the command `pip install pyserial`
 
 ### Step 6: Download Ground Control
 Download the latest version of the Ground Control source code from [https://github.com/MaslowCNC/GroundControl](https://github.com/MaslowCNC/GroundControl) using the **"Clone or download"** button on in the upper right of the screen.
-![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.JPG)
+![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.jpg)
 
 ### Step 7: Launch Ground Control
 Launch Ground Control using the command `python main.py` from within the Ground Control folder which contains the file main.py
