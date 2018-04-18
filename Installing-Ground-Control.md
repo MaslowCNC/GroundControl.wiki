@@ -4,10 +4,12 @@ Ground Control is free and is updated every other week with new features.
 
 Ground Control runs on Windows, Mac, and Linux computers.
 
-For instructions to install Ground Control on a Windows computer click [here](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
+Click below for instructions to install Ground Control on your system:
+- [Windows computer](https://github.com/MaslowCNC/GroundControl/wiki/Windows)
+- [Mac computer](https://github.com/MaslowCNC/GroundControl/wiki/Mac)
+- [Linux computer](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
+- [Raspberry Pi](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi)
 
-For instructions to install Ground Control on a Mac computer click [here](https://github.com/MaslowCNC/GroundControl/wiki/Mac)
-
-For instructions to install Ground Control on a Linux computer click [here](https://github.com/MaslowCNC/GroundControl/wiki/Linux)
+Here is the [Ground Control Users Guide](https://github.com/MaslowCNC/GroundControl/wiki/Ground-Control-Users-Guide)
 
 ![Maslow Ground Control](https://raw.githubusercontent.com/MaslowCNC/GroundControl/master/mainpicture.jpg)
