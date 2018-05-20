@@ -22,3 +22,19 @@ Download a copy of the Ground Control source code from [https://github.com/Maslo
 ### Step 4: Launch Ground Control
 Launch Ground Control by using the command `python main.py` from within the folder 
 
+Optional: Make a desktop shortcut to launch GC (tested on Lubuntu)
+1. Create a new file on the desktop (or wherever you want the shortcut)
+2. Copy/Paste the following into the file:
+
+[Desktop Entry]
+Name=GC Shortcut
+Exec=python /home/username/Documents/GroundControl-master/main.py
+Type=Application
+Terminal=true
+Path=me/username/Documents/GroundControl-master/
+StartupNotify=false
+X-KeepTerminal=false
+
+3. Change "Name=" to whatever name you want for the shortcut
+4. Make sure the paths for "Exec=" and "Path=" are correct (including changing "username" to **your** username)
+5. Save file. You should now be able to open/double-click it to launch GC!
