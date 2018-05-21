@@ -33,7 +33,7 @@ Optional: Make a desktop shortcut to launch GC (tested on Lubuntu)
      Terminal=true  
      Path=me/username/Documents/GroundControl-master/  
      StartupNotify=false  
-     X-KeepTerminal=false  
+     X-KeepTerminal=false
 
 3. Change "Name=" to whatever name you want for the shortcut
 4. Make sure the paths for "Exec=" and "Path=" are correct (including changing "username" to **your** username)
