@@ -28,7 +28,7 @@
 * M06 | tool change, pause for response
 * M30 | program end with return to top
 
-*Note: The Maslow has no way of determining direction of rotation, so M04 will have the same result as M03
+*Note: The Maslow has no way of determining direction of rotation, so M04 will have the same result as M03.  Normally supported on 'spindles' rather than routers used as spindles.
 
 ---
 ### G Code Links
