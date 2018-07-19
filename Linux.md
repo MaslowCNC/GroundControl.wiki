@@ -19,7 +19,16 @@ On Debian/Ubuntu distros you may be able to install pySerial using `sudo apt-get
 ### Step 3: Download the Source Code
 Download a copy of the Ground Control source code from [https://github.com/MaslowCNC/GroundControl](https://github.com/MaslowCNC/GroundControl) using the **"clone or download"** button on the right side.
 ![Download Source](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Source.jpg)
-### Step 4: Launch Ground Control
+
+### Step 4: Make Sure Your Linux User Account is a Member of the dialout and tty Groups
+Launch a terminal window (ctrl-alt-T is a handy shortcut in some Linux distros) and type the following commands:
+
+sudo usermod -a -G tty $USER
+sudo usermod -a -G dialout $USER
+
+Note that the "sudo" in this command means that you will need to type your password and your account has to have permission to act as root.  If this is not the case, you may need to ask your system administrator to run those commands, but substituting your user name for "$USER". 
+
+### Step 5: Launch Ground Control
 Launch Ground Control by using the command `python main.py` from within the folder 
 
 Optional: Make a desktop shortcut to launch GC (tested on Lubuntu)
