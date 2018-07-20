@@ -23,10 +23,10 @@ Download a copy of the Ground Control source code from [https://github.com/Maslo
 ### Step 4: Make Sure Your Linux User Account is a Member of the dialout and tty Groups
 Launch a terminal window (ctrl-alt-T is a handy shortcut in some Linux distros) and type the following commands:
 
-'''bash
+```bash
 sudo usermod -a -G tty $USER
 sudo usermod -a -G dialout $USER
-'''
+```
 
 Note that the "sudo" in this command means that you will need to type your password and your account has to have permission to act as root.  If this is not the case, you may need to ask your system administrator to run those commands, but substituting your user name for "$USER". 
 
