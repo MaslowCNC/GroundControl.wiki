@@ -6,6 +6,9 @@
 ## How to install Ground Control from the source
 Note, this method does not work well for Raspberry Pi. See the Raspberry Pi instructions [here](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi).
 
+### Step 0: Check for OpenGL 2
+Kivy is the python library that handles the GUI of the Ground Control program.  Kivy requires OpenGL 2 or higher or on Linux the mesa emulator.  Check your version with the command `glxinfo | grep "OpenGL version"`. You should get an output string like `OpenGL version string: 3.0 Mesa 18.0.5` or instructions for installing mesa.  If not, you can update mesa with the command `sudo apt-get update && sudo apt-get install mesa-utils`.
+
 ### Step 1: Install Kivy
 Install Kivy using by folowing the instructions found at [https://kivy.org/docs/installation/installation-linux.html](https://kivy.org/docs/installation/installation-linux.html)
 
