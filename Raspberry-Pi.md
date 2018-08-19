@@ -126,10 +126,11 @@ after install of the OS,
 So rasberry pi offical screen is upside down, to flip the screen:
 
 In Terminal, type:
-`sudo nano /boot/config.txt`
+    `sudo nano /boot/config.txt`
     
 Add the line:
-`lcd_rotate=2` to the top of the file.
+    `lcd_rotate=2`
+to the top of the file.
     
 Press: 
 CTRL+X.
@@ -140,49 +141,49 @@ And reboot
 ### Step 8.3: install dependencies
 The following dependencies must be installed. (just copy and paste, Nice part about having the desktop version ;) )
 
-`sudo apt-get update`
-`sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev \`
-   `pkg-config libgl1-mesa-dev libgles2-mesa-dev \`
-   `python-setuptools libgstreamer1.0-dev git-core \`
-   `gstreamer1.0-plugins-{bad,base,good,ugly} \`
-   `gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \`
-   `xclip xsel`
+    sudo apt-get update
+    sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev \
+        pkg-config libgl1-mesa-dev libgles2-mesa-dev \
+        python-setuptools libgstreamer1.0-dev git-core \
+        gstreamer1.0-plugins-{bad,base,good,ugly} \
+        gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \
+        xclip xsel`
 
 ### Step 8.4: Install and force update PySerial (MUST DO)
 
-`sudo apt-get install python-serial`
-`sudo pip install --upgrade pyserial`
+    sudo apt-get install python-serial
+    sudo pip install --upgrade pyserial
 
 ### Step 8.5:Cython Pygments docutils
 
-`sudo pip install cython pygments docutils`
+    sudo pip install cython pygments docutils
 
 ### Step 8.6: Installing Kivy (setup can take a while since you are building the program from source, so just a FYI)
 
-`git clone https://github.com/kivy/kivy`
-`cd kivy`
-`python setup.py build`
-`sudo python setup.py install`
+    git clone https://github.com/kivy/kivy
+    cd kivy
+    python setup.py build
+    sudo python setup.py install
 
 ### Step 8.7: Enabling the touch screen
 
 To enable touch, you'll need to make a modification to the default Kivy configuration file. To create that file, first run an example:
 
-`python ~/kivy/examples/demo/pictures/main.py`
+    python ~/kivy/examples/demo/pictures/main.py
 
 Quit the example with Ctrl+C and then open the newly-created config.ini file in your /.kivy/ folder in your home folder (FYI this will be hidden, so you can right click and "show hidden" if you are going through the file explorer instead of terminal) for editing:
 
-`nano ~/.kivy/config.ini`
+    nano ~/.kivy/config.ini
 
 Go into the [input] section, remove the following sections of lines (there will be a mouse line and another line under it) replace those 2 lines with the following:
 
-`mouse = mouse`
-`mtdev_%(name)s = probesysfs,provider=mtdev`
-`hid_%(name)s = probesysfs,provider=hidinput`
+    mouse = mouse
+    mtdev_%(name)s = probesysfs,provider=mtdev
+    hid_%(name)s = probesysfs,provider=hidinput
 
 Launch the multi touch pictures demo again. this time verify that the Tap, drag, pinch, and rotate are working:
 
-`python ~/kivy/examples/demo/pictures/main.py`
+    python ~/kivy/examples/demo/pictures/main.py
 
 Type Control+C to exit the pictures demo.
 
