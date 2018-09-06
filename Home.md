@@ -42,9 +42,9 @@ Interesting 3rd Party Example [Project Websites](https://github.com/MaslowCNC/Co
 * [G Code and MaslowCNC](https://github.com/MaslowCNC/GroundControl/wiki/G-Code-and-MaslowCNC)
 * [List of CAM programs](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs)
 * [Autodesk Fusion360](https://github.com/MaslowCNC/GroundControl/wiki/Fusion360-with-MaslowCNC)
-* [Easel]
-* [JSCut]
-* [Heeks CAD]
+* [Easel](http://easel.inventables.com/users/sign_in)
+* [JSCut](http://jscut.org/)
+* [Heeks CAD](https://sites.google.com/site/heekscad/)
 * [MakerCam](https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM)
-* [PyCAM]
-* [VCarve/Aspire]
+* [PyCAM](http://pycam.sourceforge.net/)
+* [VCarve/Aspire](https://www.vectric.com/index.html)
