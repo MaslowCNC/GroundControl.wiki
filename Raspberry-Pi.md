@@ -171,6 +171,8 @@ To enable touch, you'll need to make a modification to the default Kivy configur
 
     python ~/kivy/examples/demo/pictures/main.py
 
+(If this gives you a segmentation fault you need to remove and downgrade your libsdl2 version and re-build kivy)
+
 Quit the example with Ctrl+C and then open the newly-created config.ini file in your /.kivy/ folder in your home folder (FYI this will be hidden, so you can right click and "show hidden" if you are going through the file explorer instead of terminal) for editing:
 
     nano ~/.kivy/config.ini
