@@ -1,5 +1,8 @@
 **[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki) | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | **[Software](https://github.com/MaslowCNC/GroundControl/wiki)** | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
+**Important note: the Maslow community is slowly migrating the wiki to the [Maslow Forums](https://forums.maslowcnc.com/c/wiki).  For the time being there may be information on this wiki which has not been ported and there may be newer information on that wiki that will never make it here.  Sorry for the inconvenience.  You can help by identifying missing information and copying it to the forums.**
+
+
 # Welcome to the Software wiki!
  
 This is a place meant to serve as a repository for information about the PC side software of the Maslow CNC. The forums provide a good place to chat and swap ideas, but as the conversation moves on information can be lost. The role of the wiki is to provide a place to preserve information which can be of use to future CNC builders.
