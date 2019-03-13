@@ -3,6 +3,8 @@
 
 # Linux
 
+##Chromebook - Samsung Chromebook Pro- See below for more information##
+
 ## How to install Ground Control from the source
 Note, this method does not work well for Raspberry Pi. See the Raspberry Pi instructions [here](https://github.com/MaslowCNC/GroundControl/wiki/Raspberry-Pi).
 
@@ -52,3 +54,26 @@ Optional: Make a desktop shortcut to launch GC (tested on Lubuntu)
 3. Change "Name=" to whatever name you want for the shortcut
 4. Make sure the paths for "Exec=" and "Path=" are correct (including changing "username" to **your** username)
 5. Save file. You should now be able to open/double-click it to launch GC!
+
+##Chromebook##
+
+See link: 
+
+https://github.com/dnschneid/crouton
+
+This allows you to install a chroot environment. I have been using this method for months and it is the only way I control Maslow as of now.
+
+Keep in mind you will need to put your Chromebook into Dev mode. This will wipe your device! However, being a Chromebook you probably don't have much local information not backed up on the device.
+
+Also save your groundcontrol.ini file from wherever you had Maslow up and running to begin with. And copy it to Chromebook once you are up and running. You will not need to recalibrate! 
+
+
+A bit more on my process:
+
+I installed xfce4 bionic version and have no issues at all. I also was able to get my Dropbox client installed and in sync. I design on my main laptop and then save my gcode file to Dropbox.
+
+This will sync in seconds to the Chromebook, usual by the time I get up turn around.
+
+Load up your code and run Maslow! 
+
+I hope this helps! 
