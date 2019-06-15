@@ -3,6 +3,7 @@
 
 | Name            | Free (yes/no):| Website:                                |  Notes:                                   |
 | ----------------|:-------------:|:---------------------------------------:|:-----------------------------------------:|
+| DXF2GCODE      |    Yes        | https://sourceforge.net/projects/dxf2gcode/ | Simple program to convert DXF shapes to G-Code paths. Runs on your PC. |
 | MakerCAM      |    Yes        | www.makercam.com                         | Good place to start, somewhat infuriating |
 | JScut         |    Yes        | www.jscut.org                            | Slightly more advanced than MakerCAM      |
 | Heeks CAD     |    No         | https://sites.google.com/site/heekscad/  | Slightly more advanced than JScut, offline    |
