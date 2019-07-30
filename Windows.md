@@ -37,6 +37,8 @@ the pyserial module for USB communication (https://pythonhosted.org/pyserial/).
 To setup your computer to run Ground Control from the source code, first install python
 version 2.7.x, available for free here: https://www.python.org/downloads/
 
+*IMPORTANT* - During the installation process, make sure to look for the option to "Add python.exe to Path". This allows you to type "python" into a command prompt without needing the full path.
+
 Once you have installed python 2.7.x open the command prompt and type 
 
 ```
@@ -56,6 +58,7 @@ Next, you need to install Kivy and Pyserial. Fortunately, python comes with a bu
 package manager which will install both of them for you. The python package manager is 
 called pip.
 
+
 ### Step 2: Install Pyserial
 
 To install pyserial, type:
@@ -63,9 +66,17 @@ To install pyserial, type:
 python -m pip install pyserial
 ```
 
+### Step 3: Upgrade PIP (It may already be up-to-date after the python install but do this to make sure.)
+
+To upgrade PIP, type:
+```
+python -m pip install --upgrade pip
+```
+
 and let pip do it's magic.
 
-### Step 3: Install Kivy
+
+### Step 4: Install Kivy
 
 Installing Kivy is a little more complicated. First, check to make sure your version of
 pip is up to date by running:
@@ -83,6 +94,19 @@ and finally install Kivy by running:
 
 ```
 python -m pip install kivy
+```
+
+### Step 5: Install SciPy and Numpy - This can take a few minutes
+To install SciPy and Numpy, type:
+```
+python -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose
+```
+
+
+### Step 6: Install Pillow
+To install Pillow, type:
+```
+python -m pip install pillow
 ```
 
 If you have any questions or issues with this process please get in touch through
