@@ -147,7 +147,7 @@ The following dependencies must be installed. (just copy and paste, Nice part ab
         python-setuptools libgstreamer1.0-dev git-core \
         gstreamer1.0-plugins-{bad,base,good,ugly} \
         gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \
-        xclip xsel`
+        xclip xsel
 
 ### Step 8.4: Install and force update PySerial (MUST DO)
 
