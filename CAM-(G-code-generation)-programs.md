@@ -4,7 +4,7 @@
 | Name            | Free (yes/no):| Website:                                |  Notes:                                   |
 | ----------------|:-------------:|:---------------------------------------:|:-----------------------------------------:|
 | DXF2GCODE      |    Yes        | https://sourceforge.net/projects/dxf2gcode/ | Simple program to convert DXF shapes to G-Code paths. Runs on your PC. |
-| MakerCAM      |    Yes        | www.makercam.com                         | Good place to start, somewhat infuriating |
+| MakerCAM      |    Yes        | www.makercam.com                         | No longer a good place to start.  Somewhat infuriating.  Uses Flash so support in all browsers is rapidly drying up (or already gone) and Adobe will formally withdraw Flash in 2020. |
 | JScut         |    Yes        | www.jscut.org                            | Slightly more advanced than MakerCAM      |
 | Heeks CAD     |    No         | https://sites.google.com/site/heekscad/  | Slightly more advanced than JScut, offline    |
 | Fusion 360    |    Yes        | [How to get a Fusion 360 School/Enthusiast license](https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-activate-start-up-or-educational-licensing-for-Fusion-360.html) [MaslowCNC Post processor download here](https://cam.autodesk.com/hsmposts?p=maslowcnc) | Compatible with Windows and Mac. Proprietary licence, but free for educational or hobbyist use. Requires internet connection, Cloud based, but allows file export.|
