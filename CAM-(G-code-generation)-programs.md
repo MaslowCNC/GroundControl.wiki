@@ -14,3 +14,4 @@
 |    LaserWeb     |     Yes       |https://laserweb.github.io/LaserWeb4/dist/      |Online or offline, Windows, Linux, Mac. Opens .DXF and .SVG files|
 |    FreeCAD     |     Yes       |https://www.freecadweb.org/      |Offline CAD/CAM, Windows, Linux, Mac. Under Development, so expect bugs. Forum friendly and helpful|
 | BlenderCAM     | Yes | http://blendercam.blogspot.cz/ | Cross-platform, powerful, but development seems dormant. |
+| KaryaCNC     | Yes | https://github.com/ryannining/karyacnc | Cross-platform, Tight integrated with inkscape, color code path operation (Cut, Pocket, Engraving, Vcarving) support CNC router, Laser |
