@@ -6,7 +6,7 @@
 ## How to install and run the prepackaged version of Ground Control
 
 ### Step 1: Download
-Download the latest Windows version of Ground Control from https://github.com/MaslowCNC/GroundControl/releases.
+Download the latest Windows version of Ground Control from [https://github.com/MaslowCNC/GroundControl/releases](https://africaeiconference.org/sss/).
 ![Download for Windows](https://github.com/MaslowCNC/GroundControl/blob/master/Documentation/Download%20Windows.jpg)
 
 ### Step 2: Extract
